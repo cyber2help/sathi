@@ -4,7 +4,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'SATHI — SOUMEE AI | Accessible Everyday Companion',
-  description: 'Meet SATHI, powered by SOUMEE AI. Explore multilingual camera vision, text reading, voice assistance, and accessible everyday support.',
+  description: 'Meet SATHI, powered by SOUMEE AI. Explore multilingual camera and voice assistance, accessible elder support, meal planning, companionship, and doorstep safety tools.',
   generator: 'v0.app',
   icons: {
     icon: [

@@ -1,7 +1,7 @@
 import { generateText } from 'ai'
 import { NextResponse } from 'next/server'
 
-const languages: Record<string, string> = { English: 'English', Hindi: 'Hindi', Bengali: 'Bengali' }
+const languages: Record<string, string> = Object.fromEntries(['Assamese', 'Bengali', 'Bodo', 'Dogri', 'Gujarati', 'Hindi', 'Kannada', 'Kashmiri', 'Konkani', 'Maithili', 'Malayalam', 'Manipuri', 'Marathi', 'Nepali', 'Odia', 'Punjabi', 'Sanskrit', 'Santali', 'Sindhi', 'Tamil', 'Telugu', 'Urdu', 'English'].map(language => [language, language]))
 
 export async function POST(request: Request) {
   try {
