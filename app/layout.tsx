@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'SATHI — One voice. Every ability.',
-  description: 'SATHI, powered by SOUMEE AI: an accessible companion for independent living, communication, and everyday support.',
+  title: 'SATHI — SOUMEE AI | Accessible Everyday Companion',
+  description: 'Meet SATHI, powered by SOUMEE AI. Explore multilingual camera vision, text reading, voice assistance, and accessible everyday support.',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -26,11 +26,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light dark',
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: 'white' },
-    { media: '(prefers-color-scheme: dark)', color: 'black' },
-  ],
+  colorScheme: 'dark',
+  themeColor: '#070b14',
 }
 
 export default function RootLayout({
